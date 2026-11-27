@@ -1,10 +1,136 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="refresh" content="0; url=MyCV.pdf">
-    <title>Redirecting to CV</title>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Academic CV</title>
+  <meta name="description"
+        content="Academic Curriculum Vitae - PDF">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f5f6f8;
+      color: #222;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header {
+      background: white;
+      padding: 20px 5%;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .header-content {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 0 0 8px;
+    }
+
+    p {
+      color: #666;
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 10px 18px;
+      background: #2459a6;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .btn.secondary {
+      background: #edf2f9;
+      color: #2459a6;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 85vh;
+      min-height: 600px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: white;
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 12px;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 20px; }
+
+      iframe {
+        height: 70vh;
+        min-height: 400px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
+  <header>
+    <div class="header-content">
+      <h1>Academic Curriculum Vitae</h1>
+      <p>View or download my latest academic CV.</p>
+
+      <div class="buttons">
+        <a class="btn"
+           href="./MyCV.pdf"
+           target="_blank"
+           rel="noopener">
+          Open PDF
+        </a>
+
+        <a class="btn secondary"
+           href="./MyCV.pdf"
+           download="Academic_CV.pdf">
+          Download CV
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <iframe
+      src="./MyCV.pdf#view=FitH"
+      title="Academic Curriculum Vitae">
+    </iframe>
+  </main>
+
+  <footer>
+    Academic CV | Hosted on GitHub Pages
+  </footer>
+
 </body>
 </html>
